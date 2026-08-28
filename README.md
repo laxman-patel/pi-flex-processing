@@ -37,8 +37,10 @@ Alias:
 
 ## Supported OpenAI Flex models
 
-As of 2026-05-29, OpenAI's Flex pricing table lists:
-
+As of 2026-08-28, OpenAI's Flex pricing table lists:
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+-	`gpt-5.6-luna`
 - `gpt-5.5`
 - `gpt-5.5-pro`
 - `gpt-5.4`
